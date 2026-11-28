@@ -26,6 +26,7 @@ Todos os textos, URLs, decisões de assets e correções abaixo foram validados 
 - **Assets Visuais Principais — Frases interativas ao clicar nos Baobás:**
   - **Baobá de Abertura (Tela 01):** `"plantando tecnologia como quem planta baobás, pensando em séculos"`
   - **Baobá de Fechamento (Tela 08):** `"código como raiz. futuro como sombra"`
+  - **Crédito abaixo de ambas (pulando uma linha):** `"Baobab à Mohéli" (1863), de Désiré Charnay`
 
 ---
 
