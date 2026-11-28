@@ -4,7 +4,7 @@
 - **Branch de código:** `feat/05-projetos-revista-e-tri-popup`
 - **Funcionalidades do Catálogo:** **F11** (`ProjectSquircleCard`), **F12** (`ClickGatedTriPopup`), **F13** (`ScrollToDismissPopups`), integradas ao **F10** (`SplitViewContinuousScrub`)
 - **Skills Aplicadas:** Skill 01 (folhas de revista individuais e tela dividida), Skill 02 (`Framer Motion` + `AnimatePresence` + `useReducedMotion`), Skill 03 (`ClickGatedTriPopup` com visibilidade `>= 95%`, 3 pop-ups padronizados com stagger 40–50ms e recolhimento ao rolar > `10px`), Skill 04 (Design System + Apple P&B `strokeWidth={1.5}`)
-- **Status:** Aguardando aprovação da proprietária
+- **Status:** Aprovada pela proprietária
 
 ---
 
