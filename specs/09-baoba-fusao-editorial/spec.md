@@ -14,4 +14,7 @@
 2. **Transição Suave na Base (Fade-out):**
    - Aplicar máscara CSS (`mask-image` e `-webkit-mask-image` com `linear-gradient` multi-stop) dissolvendo suavemente a base do tronco em transparência total na altura do botão `EXPLORAR PORTFÓLIO` / `VOLTAR AO INÍCIO`, eliminando completamente o corte reto inferior.
 3. **Profundidade, Respiro e Responsividade:**
-   - Reposicionar e escalar o container da árvore (`h-[78vh]` mobile / `md:h-[82vh]` desktop com respiro superior `pt-14 md:pt-16`) para que os galhos superiores respirem no topo da viewport e criem transição fluida até o botão CTA, preservando o crescimento lateral no scroll (`gsap.ticker`).
+   - Reposicionar e escalar o container da árvore (`aspect-[1270/1600]`, `h-[74vh]` mobile / `md:h-[82vh]` desktop com respiro superior `pt-14 md:pt-16`) e aplicar máscara horizontal complementar dissolvendo os cortes retos dos galhos laterais.
+4. **Frases Interativas ao Clicar nos Baobás:**
+   - **Tela 01 (Baobá de abertura):** clicar na árvore revela suavemente na lateral direita, em tipografia pequena, fina (`font-light`) e sem marcações/caixas: `"plantando tecnologia como quem planta baobás, pensando em séculos"`.
+   - **Tela 08 (Baobá de fechamento):** clicar na árvore revela na lateral direita no mesmo estilo delicado: `"código como raiz. futuro como sombra"`.

@@ -23,6 +23,10 @@ Todos os textos, URLs, decisões de assets e correções abaixo foram validados 
   - **Foto séria:** `imgs/principais/fotoperfil1.jpg` → `public/images/principais/fotoperfil1.jpg`
   - **Foto divertida:** `imgs/principais/fotoperfil2.heic` → `public/images/principais/fotoperfil2.jpg`
 
+- **Assets Visuais Principais — Frases interativas ao clicar nos Baobás:**
+  - **Baobá de Abertura (Tela 01):** `"plantando tecnologia como quem planta baobás, pensando em séculos"`
+  - **Baobá de Fechamento (Tela 08):** `"código como raiz. futuro como sombra"`
+
 ---
 
 ## 3. Home
