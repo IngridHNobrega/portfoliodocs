@@ -19,5 +19,5 @@ Cada funcionalidade nasce como uma spec aprovada em `specs/<id>-<feature>/` ante
 | **03** | `feat/03-barra-lateral-e-navegacao` | **F03** (`AutoHideSidebar`), **F04** (`BrasiliaLiveClock`), **F05** (`DirectAnchorJump`), **F06** (`SharedElementMorphism`) | Concluída (PR #3) |
 | **04** | `feat/04-home-interativa` | **F07** (`InteractiveColorTypography`), Idiomas e **F08** (`PortfolioStackColophon`) | Concluída (PR #4) |
 | **05** | `feat/05-projetos-revista-e-tri-popup` | **F11** (`ProjectSquircleCard`), **F12** (`ClickGatedTriPopup`), **F13** (`ScrollToDismissPopups`) | Concluída (PR #5) |
-| **06** | `feat/06-quem-sou-eu-e-frase-estatica` | **F14** (`EditorialBioColumns` & `DualPersonaPortrait`), **F15** (`PinnedTypographicInterlude`) | Spec em revisão |
+| **06** | `feat/06-quem-sou-eu-e-frase-estatica` | **F14** (`EditorialBioColumns` & `DualPersonaPortrait`), **F15** (`PinnedTypographicInterlude`) | Aprovada — em implementação |
 | **07** | `feat/07-interesses-contato-e-mobile` | **F16** (`PersonalInterestsGallery` incl. Confeitaria), **F17** (`WorkTogetherSection`), polimento final de **F18** (`MobileVerticalFallback`) | Pendente |

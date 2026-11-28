@@ -4,7 +4,7 @@
 - **Branch de código:** `feat/06-quem-sou-eu-e-frase-estatica`
 - **Funcionalidades do Catálogo:** **F14** (`EditorialBioColumns` & `DualPersonaPortrait`) e **F15** (`PinnedTypographicInterlude`)
 - **Skills Aplicadas:** Skill 01 (Pinned Interlude no ponto médio do fluxo horizontal), Skill 02 (Morphismo/transição suave + `useReducedMotion`), Skill 04 (Design System + Apple P&B), Skill 05 (Layout editorial de texto longo em colunas horizontais sem `overflow-y: auto`)
-- **Status:** Aguardando aprovação da proprietária
+- **Status:** Aprovada pela proprietária
 
 ---
 
