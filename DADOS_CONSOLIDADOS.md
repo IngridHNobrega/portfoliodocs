@@ -100,7 +100,7 @@ Todos os textos, URLs, decisões de assets e correções abaixo foram validados 
 ### Projeto 05 — CULTIVA
 - **ID:** `projeto-05`
 - **Nome:** `CULTIVA`
-- **Resumo curto (card):** `Aplicativo com IA que ajuda jovens adultos e estudantes a transformar bons hábitos em decisões simples e sustentáveis em Nutrição, Saúde Física, Saúde Mental e Estudos (ODS 3 e 4)`
+- **Resumo curto (card):** `IA para Nutrição, Saúde Física, Estudos e Saúde Mental em um só APP.`
 - **Problema:** Jovens adultos e estudantes têm dificuldade para conciliar alimentação, atividade física e estudos em rotinas concorrentes, agravada pelo alto esforço de registro em apps tradicionais e pela baixa confiabilidade técnica de informações sobre saúde nas redes sociais.
 - **Onde atuei:** Atuei como Product Owner e em Engenharia de IA e Dados (tratativa de dados e documentos) no Grupo 12 (Residência em IA — Instituto Eldorado), conduzindo o alinhamento de produto, a curadoria, limpeza, normalização e estruturação do corpus documental científico para o pipeline RAG, além do acompanhamento dos contratos de dados e da avaliação de qualidade das respostas.
 - **Dificuldades:** Tratar issues relacionadas à busca incorreta no RAG, conduzir decisões arquiteturais e de infraestrutura (como a avaliação entre pgvector e ChromaDB) para aprimorar a qualidade da busca e o tempo de resposta, e cumprir os prazos de entrega sem atrasos — superados por meio da melhoria do corpus e de busca externa em sites confiáveis predefinidos via web scraping.
