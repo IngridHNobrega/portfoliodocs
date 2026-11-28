@@ -11,7 +11,7 @@
 ## 1. Objetivo
 
 Implementar a **Tela 02 — Home** completa do portfólio editorial, unindo inspiração em `glorialo.design` e tipografia limpa estilo Pinterest (`Plus Jakarta Sans`):
-1. **F07 (`InteractiveColorTypography`):** Nome Completo e Função iniciam em preto forte (`#141413`) e, ao serem clicados, ciclam suavemente pelas cores legíveis da paleta oficial (`#141413` → `#E07A48` → `#7C6AE6` → `#3B82F6` → `#2E9B73` → `#141413`);
+1. **F07 (`InteractiveColorTypography`):** Nome Completo e Função iniciam em preto forte (`#141413`) e mudam suavemente de cor **ao passar o mouse por cima (`hover`)**, ciclando pelas cores legíveis da paleta oficial (`#141413` → `#E07A48` → `#7C6AE6` → `#3B82F6` → `#2E9B73` → `#141413`), mantendo suporte a toque/clique para dispositivos móveis e teclado;
 2. **Idiomas abaixo da função:** Exibição limpa e estruturada dos 4 idiomas definidos em `DADOS_CONSOLIDADOS.md`;
 3. **F08 (`PortfolioStackColophon`):** Colofão discreto no rodapé da Home listando exatamente as tecnologias usadas para construir o portfólio.
 
@@ -19,14 +19,15 @@ Implementar a **Tela 02 — Home** completa do portfólio editorial, unindo insp
 
 ## 2. Requisitos Funcionais e Técnicos
 
-### RF-04.1 — Tipografia Colorida ao Clique (`F07`)
+### RF-04.1 — Tipografia Colorida ao Passar o Mouse (`F07`)
 - Renderizar na Tela 02 (`02-home`):
-  - **Nome Completo:** `INGRID HANNA DE OLIVEIRA NÓBREGA` em `Plus Jakarta Sans` (`font-extrabold tracking-[-0.03em]`), elemento `<h1>` interativo clicável.
-  - **Função:** `DESENVOLVEDORA JÚNIOR / INTELIGÊNCIA ARTIFICIAL / MACHINE LEARNING`, elemento interativo clicável logo abaixo do nome.
+  - **Nome Completo:** `INGRID HANNA DE OLIVEIRA NÓBREGA` em `Plus Jakarta Sans` (`font-extrabold tracking-[-0.03em]`), elemento `<h1>` interativo.
+  - **Função:** `DESENVOLVEDORA JÚNIOR / INTELIGÊNCIA ARTIFICIAL / MACHINE LEARNING`, elemento interativo logo abaixo do nome.
 - **Ciclo estrito de cores (`portfolioData.home.clickPalette`):**
   - `#141413` (`--ink-primary`) → `#E07A48` (`--click-peach`) → `#7C6AE6` (`--click-lavender`) → `#3B82F6` (`--click-sky`) → `#2E9B73` (`--click-sage`) → `#141413`.
-- Nome Completo e Função mantêm índices independentes de cor (cada clique avança a cor daquele bloco com transição suave e resposta tátil sutil com `motion.button`, respeitando `useReducedMotion()`).
-- Ambos os blocos devem ser acessíveis via teclado (`<button type="button">` com `focus-visible` limpo e `aria-label` descrevendo a ação de alternar a cor).
+- **Gatilho principal — Hover (`onMouseEnter`):**
+  - Passar o mouse sobre o Nome Completo ou sobre a Função já alterna imediatamente para a próxima cor da paleta (sem necessidade de clicar), mantendo a cor escolhida após o ponteiro sair e avançando para a próxima cor a cada nova passagem do mouse.
+  - Também responde a clique/toque (`onClick`) para compatibilidade total em celulares (touch) e acionamento via teclado (`focus-visible` limpo), com estados independentes para Nome e Função.
 
 ### RF-04.2 — Bloco de Idiomas Abaixo da Função
 - Exibir abaixo da função os 4 idiomas exatos de `portfolioData.home.languages`:
@@ -57,7 +58,7 @@ Implementar a **Tela 02 — Home** completa do portfólio editorial, unindo insp
 ## 4. Critérios de Aceite Verificáveis
 
 - [ ] `npm run lint`, `npx tsc --noEmit` e `npm run build` passam com **0 erros**.
-- [ ] Nome Completo e Função iniciam em `#141413` e ciclam exatamente na ordem `#141413` → `#E07A48` → `#7C6AE6` → `#3B82F6` → `#2E9B73` → `#141413` ao clicar ou acionar via teclado.
+- [ ] Nome Completo e Função iniciam em `#141413` e ciclam exatamente na ordem `#141413` → `#E07A48` → `#7C6AE6` → `#3B82F6` → `#2E9B73` → `#141413` ao **passar o mouse por cima (`hover`)**, mantendo suporte a toque/clique em mobile e teclado.
 - [ ] Todos os 4 idiomas aparecem abaixo da função exatamente conforme `DADOS_CONSOLIDADOS.md`.
 - [ ] O rodapé da Home exibe o colofão técnico em tamanho menor com a lista exata `Next.js, TypeScript, Tailwind CSS, GSAP, Framer Motion, Lenis`.
 - [ ] Iconografia usa exclusivamente `lucide-react` em `#141413` com `strokeWidth={1.5}`.

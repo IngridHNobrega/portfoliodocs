@@ -15,8 +15,8 @@ portifoliobaoba/
 ## 2. Decisões Técnicas Chave
 
 1. **Interação `InteractiveColorTypography` (`F07`):**
-   - Dois estados independentes `nameColorIndex` e `roleColorIndex` iniciados em `0` (`#141413`), avançando com `(prev + 1) % palette.length`.
-   - Transição suave de cor (`transition-colors duration-300`) e micro-pressão (`whileTap={{ scale: 0.99 }}` quando `!prefersReducedMotion`).
+   - Dois estados independentes `nameColorIndex` e `roleColorIndex` iniciados em `0` (`#141413`), avançando com `(prev + 1) % palette.length` no evento `onMouseEnter` (hover) e também no `onClick` (mobile/teclado).
+   - Transição suave de cor (`transition-colors duration-300`) respeitando `useReducedMotion()`.
 2. **Hierarquia Editorial:**
    - Cabeçalho minimalista (`HANNA NÓBREGA` / `02 / 08`), área central espaçosa para o `<h1>` interativo + função interativa + faixa de idiomas, e rodapé dedicado ao colofão técnico (`PortfolioStackColophon` — F08).
 
