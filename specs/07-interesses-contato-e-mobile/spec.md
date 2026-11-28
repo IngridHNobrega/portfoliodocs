@@ -4,7 +4,7 @@
 - **Branch de código:** `feat/07-interesses-contato-e-mobile`
 - **Funcionalidades do Catálogo:** **F16** (`PersonalInterestsGallery`), **F17** (`WorkTogetherSection`) e fechamento completo de **F18** (`MobileVerticalFallback`)
 - **Skills Aplicadas:** Skill 02 (Morphismo Framer Motion nos links de contato + `useReducedMotion`), Skill 04 (Design System + Apple P&B `strokeWidth={1.5}`), Skill 05 (Responsividade `< 768px` sem conflito de scroll)
-- **Status:** Aguardando aprovação da proprietária
+- **Status:** Aprovada pela proprietária
 
 ---
 
