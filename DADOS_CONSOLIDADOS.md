@@ -88,8 +88,8 @@ Todos os textos, URLs, decisões de assets e correções abaixo foram validados 
 - **Onde atuei:** Desenvolvimento front-end completo com Next.js 14 (App Router), TypeScript, Tailwind CSS e Framer Motion, incluindo design em Glassmorphism, seções de conversão (Hero, métricas, tabela comparativa, catálogo filtrável, avaliações, FAQ) e geração dinâmica de mensagens para WhatsApp (`utils/whatsapp.ts`).
 - **Dificuldades:** Equilibrar efeitos visuais de Glassmorphism (`backdrop-blur`) e animações com carregamento rápido (< 3s) e construir um catálogo filtrável de vidros e forros de PVC com envio contextualizado do modelo escolhido para o WhatsApp.
 - **Como foi resolvido:** Entrega de uma landing page responsiva de alta conversão, com catálogo visual otimizado via `next/image`, botão flutuante pulsante (FAB) e fluxo de orçamento direto para o WhatsApp oficial da empresa.
-- **Pop-up 1 (backlog de imagem):** Aguardando print 1 da interface a ser fornecido pela proprietária (placeholder editorial limpo de backlog).
-- **Pop-up 2 (backlog de imagem):** Aguardando print 2 da interface a ser fornecido pela proprietária (placeholder editorial limpo de backlog).
+- **Pop-up 1 (imagem):** Tela inicial em Glassmorphism — RP Atacadão (`imgs/projetos/landingpage2.jpg` → `public/images/projetos/vidracaria-hero.jpg`)
+- **Pop-up 2 (imagem):** Catálogo filtrável de serviços com CTA para WhatsApp (`imgs/projetos/landingpage1.jpg` → `public/images/projetos/vidracaria-catalogo.jpg`)
 - **Pop-up 3 (link):** Repositório GitHub — `https://github.com/IngridHNobrega/RP-CARVALHO-ATACADAO`
 
 ### Projeto 05 — CULTIVA
