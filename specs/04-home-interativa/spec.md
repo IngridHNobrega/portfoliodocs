@@ -4,7 +4,7 @@
 - **Branch de código:** `feat/04-home-interativa`
 - **Funcionalidades do Catálogo:** **F07** (`InteractiveColorTypography`), Idiomas da Home e **F08** (`PortfolioStackColophon`)
 - **Skills Aplicadas:** Skill 02 (Morphismo/micro-interação Framer Motion + `useReducedMotion`), Skill 04 (Design System + ciclo oficial de cores clicáveis na Home + iconografia Apple P&B)
-- **Status:** Aguardando aprovação da proprietária
+- **Status:** Aprovada pela proprietária
 
 ---
 
