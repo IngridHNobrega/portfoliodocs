@@ -10,11 +10,11 @@ Repositório independente de documentação, governança e especificações **SD
 
 ## Roadmap SDD (Branches & Especificações)
 
-Cada funcionalidade nasce como uma spec aprovada em `specs/<id>-<feature>/` antes da abertura da branch correspondente no repositório de código (`protifolioingrid`).
+Cada funcionalidade nasce como uma spec aprovada em `specs/<id>-<feature>/` antes da abertura da branch correspondente no repositório de código (`portifoliobaoba`).
 
 | ID | Branch de Código | Funcionalidades (F01–F18) | Status |
 | :--- | :--- | :--- | :--- |
-| **01** | `feat/01-fundacao-tokens-e-ci` | Fundação Next.js/TS/Tailwind, Tokens Design System, Assets, Dados Tipados, CI GitHub Actions e **F01** (`AmbientLightGlows`) | Spec em revisão |
+| **01** | `feat/01-fundacao-tokens-e-ci` | Fundação Next.js/TS/Tailwind, Tokens Design System, Assets, Dados Tipados, CI GitHub Actions e **F01** (`AmbientLightGlows`) | Aprovada — em implementação |
 | **02** | `feat/02-motor-scroll-e-baoba` | **F09** (`HorizontalMagazineEngine`), **F10** (`SplitViewContinuousScrub`), **F02** (`BaobaBookendSection`) e base de **F18** (`MobileVerticalFallback`) | Pendente |
 | **03** | `feat/03-barra-lateral-e-navegacao` | **F03** (`AutoHideSidebar`), **F04** (`BrasiliaLiveClock`), **F05** (`DirectAnchorJump`), **F06** (`SharedElementMorphism`) | Pendente |
 | **04** | `feat/04-home-interativa` | **F07** (`InteractiveColorTypography`), Idiomas e **F08** (`PortfolioStackColophon`) | Pendente |

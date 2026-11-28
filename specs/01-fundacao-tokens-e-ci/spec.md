@@ -3,7 +3,7 @@
 - **Feature ID:** `01-fundacao-tokens-e-ci`
 - **Branch de código:** `feat/01-fundacao-tokens-e-ci`
 - **Funcionalidade do Catálogo:** **F01** (`AmbientLightGlows`) + Fundação Arquitetural (§5, §6 e §7 de `VISAO_DE_PRODUTO.md`)
-- **Status:** Aguardando aprovação da proprietária
+- **Status:** Aprovada pela proprietária
 
 ---
 

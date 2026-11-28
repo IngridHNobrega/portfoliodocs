@@ -10,7 +10,7 @@ Todos os textos, URLs, decisões de assets e correções abaixo foram validados 
 - **Monograma / Nome curto:** `HANNA NÓBREGA`
 - **Função / Título profissional:** `DESENVOLVEDORA JÚNIOR / INTELIGÊNCIA ARTIFICIAL / MACHINE LEARNING`
 - **GitHub username:** `IngridHNobrega`
-- **Repositório de código:** `protifolioingrid` (local: `portifoliobaoba/`)
+- **Repositório de código:** `portifoliobaoba` (local: `portifoliobaoba/`)
 - **Repositório de documentos (pasta independente dentro do repo de código):** `portfoliodocs` (local: `portifoliobaoba/portfoliodocs/`)
 
 ---
