@@ -16,7 +16,7 @@ Cada funcionalidade nasce como uma spec aprovada em `specs/<id>-<feature>/` ante
 | :--- | :--- | :--- | :--- |
 | **01** | `feat/01-fundacao-tokens-e-ci` | Fundação Next.js/TS/Tailwind, Tokens Design System, Assets, Dados Tipados, CI GitHub Actions e **F01** (`AmbientLightGlows`) | Concluída (PR #1) |
 | **02** | `feat/02-motor-scroll-e-baoba` | **F09** (`HorizontalMagazineEngine`), **F10** (`SplitViewContinuousScrub`), **F02** (`BaobaBookendSection`) e base de **F18** (`MobileVerticalFallback`) | Concluída (PR #2) |
-| **03** | `feat/03-barra-lateral-e-navegacao` | **F03** (`AutoHideSidebar`), **F04** (`BrasiliaLiveClock`), **F05** (`DirectAnchorJump`), **F06** (`SharedElementMorphism`) | Spec em revisão |
+| **03** | `feat/03-barra-lateral-e-navegacao` | **F03** (`AutoHideSidebar`), **F04** (`BrasiliaLiveClock`), **F05** (`DirectAnchorJump`), **F06** (`SharedElementMorphism`) | Aprovada — em implementação |
 | **04** | `feat/04-home-interativa` | **F07** (`InteractiveColorTypography`), Idiomas e **F08** (`PortfolioStackColophon`) | Pendente |
 | **05** | `feat/05-projetos-revista-e-tri-popup` | **F11** (`ProjectSquircleCard`), **F12** (`ClickGatedTriPopup`), **F13** (`ScrollToDismissPopups`) | Pendente |
 | **06** | `feat/06-quem-sou-eu-e-frase-estatica` | **F14** (`EditorialBioColumns` & `DualPersonaPortrait`), **F15** (`PinnedTypographicInterlude`) | Pendente |

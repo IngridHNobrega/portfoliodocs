@@ -4,7 +4,7 @@
 - **Branch de código:** `feat/03-barra-lateral-e-navegacao`
 - **Funcionalidades do Catálogo:** **F03** (`AutoHideSidebar`), **F04** (`BrasiliaLiveClock`), **F05** (`DirectAnchorJump`), **F06** (`SharedElementMorphism`)
 - **Skills Aplicadas:** Skill 01 (Direct Anchor Jump), Skill 02 (`Framer Motion` `layout`/`layoutId`/`<LayoutGroup>` + `useReducedMotion`), Skill 04 (Relógio de Brasília sem hydration mismatch + ícones Apple P&B `strokeWidth={1.5}`)
-- **Status:** Aguardando aprovação da proprietária
+- **Status:** Aprovada pela proprietária
 
 ---
 
