@@ -4,7 +4,7 @@
 - **Branch de código:** `feat/02-motor-scroll-e-baoba`
 - **Funcionalidades do Catálogo:** **F09** (`HorizontalMagazineEngine`), **F10** (`SplitViewContinuousScrub`), **F02** (`BaobaBookendSection`) e base de **F18** (`MobileVerticalFallback`)
 - **Skills Aplicadas:** Skill 01 (`GSAP + Lenis`), Skill 04 (Baobá `mix-blend-mode: multiply` + Apple P&B), Skill 05 (`gsap.matchMedia()` `< 768px`)
-- **Status:** Aguardando aprovação da proprietária
+- **Status:** Aprovada pela proprietária
 
 ---
 
